@@ -1,6 +1,6 @@
-                                      Selenium Test Automation Framework – Swag Labs
+                                      Selenium Test Automation Framework – Amazon
 
-This repository contains a Selenium Test Automation Framework built using Java, TestNG, and Page Object Model (POM) to automate test scenarios for the Swag Labs demo application. The framework is designed following industry best practices to ensure scalability, maintainability, and reusability of test scripts.
+This repository contains a Selenium Test Automation Framework built using Java, TestNG, and Page Object Model (POM) to automate test scenarios for the Amazon ecommerce website. The framework is designed following industry best practices to ensure scalability, maintainability, and reusability of test scripts.
 
 Tech Stack- Programming Language: Java Automation Tool: Selenium WebDriver Test Framework: TestNG Design Pattern: Page Object Model (POM) Build Tool: Maven Version Control: Git & GitHub IDE: Eclipse
 
