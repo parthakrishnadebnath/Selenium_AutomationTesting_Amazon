@@ -3,12 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testCase.TC001_LowestPriceMobile">
+      <class name="testCase.TC007_AmazonHaulElectronics">
         <methods>
-          <include name="lowestPriceMobile"/>
+          <include name="amazonHaulElectronics"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCase.TC001_LowestPriceMobile -->
+      </class> <!-- testCase.TC007_AmazonHaulElectronics -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
